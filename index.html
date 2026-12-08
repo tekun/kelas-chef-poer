@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LPK Poer Culinary Academy | Kelas Chef Intensif 3 Bulan di Yogyakarta</title>
-<meta name="claude:search" content="Landing page LPK Poer Culinary Academy di Yogyakarta: kelas chef intensif 3 bulan bersama Chef Poer (Nusantara, Chinese, Eropa), kurikulum 12 minggu, jalur magang hotel, harga kelas Rp12 juta lunas atau cicilan 3 kali, asrama Rp850 ribu per bulan atau Rp2,15 juta dengan makan 3 kali sehari, FAQ dan formulir pendaftaran. Desain editorial krem dan arang dengan aksen merah bata.">
-<meta name="description" content="Kelas chef intensif 3 bulan di Yogyakarta bersama Chef Poer. Masakan Nusantara, Chinese dan Eropa, kelas kecil, dilanjutkan magang di dapur hotel.">
+<meta name="claude:search" content="Landing page LPK Poer Culinary Academy di Yogyakarta: kelas chef intensif 3 bulan bersama Chef Poer (Nusantara, Chinese, Eropa), kurikulum 12 minggu, jalur magang hotel, kelas chef Rp12 juta lunas atau cicilan 3 kali, kelas barista Rp2,75 juta dan Rp6,5 juta, kelas pastry Rp450 ribu dan Rp4,5 juta, asrama Rp850 ribu per bulan atau Rp2,15 juta dengan makan 3 kali sehari, FAQ dan formulir pendaftaran. Desain editorial krem dan arang dengan aksen merah bata.">
+<meta name="description" content="Kelas chef intensif 3 bulan bersama Chef Poer, kelas barista dan kelas pastry &amp; bakery di Yogyakarta. Kelas kecil, praktik langsung, jalur magang.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="LPK Poer Culinary Academy">
 <meta property="og:description" content="Kelas chef intensif 3 bulan di Yogyakarta. Nusantara, Chinese dan Eropa, dilanjutkan magang di dapur hotel.">
@@ -140,6 +140,26 @@ table.total th{text-align:left;font-size:12px;font-weight:600;letter-spacing:.12
 table.total td{padding:16px 12px;border-bottom:1px solid var(--line)}
 @media (max-width:960px){.prices{grid-template-columns:1fr}}
 
+
+/* programs + trainers */
+.programs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.prog{display:flex;flex-direction:column;gap:10px;text-decoration:none;border:1px solid var(--line);padding:32px 28px;background:#fbf8f3;transition:border-color .2s}
+.prog:hover{border-color:var(--accent)}
+.prog .num,.trainer .num{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.prog p{color:var(--ink-2);font-size:16px;margin:0;flex:1}
+.prog .meta{font-weight:600;font-size:14px;color:var(--accent);margin-top:8px}
+.trainer{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:center;border:1px solid rgba(255,255,255,.16);padding:24px}
+.trainer.light{border-color:var(--line);background:#fbf8f3}
+.tphoto{aspect-ratio:4/5;background:center/cover no-repeat}
+.dark .checklist{border-color:rgba(255,255,255,.16)}
+.dark .checklist li{border-color:rgba(255,255,255,.16)}
+.dark .price-card{background:var(--dark-2);border-color:rgba(255,255,255,.14)}
+.dark .price-card p{color:#b8afa2}
+.dark .price-card .amount{color:#fff}
+.dark .price-card.featured{border-color:#d9a66a;box-shadow:inset 0 4px 0 #d9a66a}
+@media (max-width:960px){.programs{grid-template-columns:1fr}}
+@media (max-width:560px){.trainer{grid-template-columns:96px 1fr;padding:18px}}
+
 /* faq */
 .faq details{border-bottom:1px solid var(--line);padding:22px 0}
 .faq details:first-child{border-top:1px solid var(--line)}
@@ -206,9 +226,10 @@ footer .brand span{color:#8f877b}
   <div class="container">
     <a class="brand" href="#top"><strong>Poer Culinary Academy</strong><span>LPK · Yogyakarta</span></a>
     <nav class="main" aria-label="Navigasi utama">
-      <a href="#program">Program</a>
-      <a href="#kurikulum">Kurikulum</a>
-      <a href="#instruktur">Instruktur</a>
+      <a href="#program-kami">Program</a>
+      <a href="#kurikulum">Kelas Chef</a>
+      <a href="#barista">Barista</a>
+      <a href="#pastry">Pastry</a>
       <a href="#magang">Magang</a>
       <a href="#biaya">Biaya</a>
       <a href="#asrama">Asrama</a>
@@ -225,7 +246,7 @@ footer .brand span{color:#8f877b}
   <div class="container">
     <span class="eyebrow" style="color:#d9a66a">Kelas Chef Intensif 3 Bulan</span>
     <h1>Belajar memasak dengan standar dapur hotel.</h1>
-    <p class="lead">Dua belas minggu praktik langsung bersama Chef Poer, chef dengan pengalaman lebih dari 30 tahun. Kuasai masakan Nusantara, Chinese dan Eropa, lalu lanjutkan dengan magang di dapur hotel di Yogyakarta.</p>
+    <p class="lead">Dua belas minggu praktik langsung bersama Chef Poer, chef dengan pengalaman lebih dari 30 tahun. Kuasai masakan Nusantara, Chinese dan Eropa, lalu lanjutkan dengan magang di dapur hotel di Yogyakarta. Tersedia juga kelas barista dan pastry bersama trainer spesialis.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#daftar">Daftar angkatan berikutnya</a>
       <a class="btn btn-ghost" href="#kurikulum">Lihat kurikulum</a>
@@ -239,10 +260,23 @@ footer .brand span{color:#8f877b}
   </div>
 </section>
 
-<section class="section" id="program">
+<section class="section" id="program-kami">
+  <div class="container">
+    <span class="eyebrow">Program kami</span>
+    <h2>Tiga jalur, satu standar Chef Poer.</h2>
+    <p class="lead" style="margin-top:20px">Setiap program diajar trainer spesialis di bidangnya, dengan kurikulum dan standar penilaian yang disusun bersama Chef Poer.</p>
+    <div class="programs">
+      <a class="prog" href="#kurikulum"><span class="num">Program utama</span><h3>Kelas Chef Intensif</h3><p>12 minggu praktik masakan Nusantara, Chinese dan Eropa, dilanjutkan magang di dapur hotel.</p><span class="meta">3 bulan · Rp12.000.000</span></a>
+      <a class="prog" href="#barista"><span class="num">Kopi</span><h3>Barista</h3><p>Dari espresso dan latte art sampai siap bekerja di coffee shop.</p><span class="meta">3 hari atau 4 minggu · mulai Rp2.750.000</span></a>
+      <a class="prog" href="#pastry"><span class="num">Pastry &amp; Bakery</span><h3>Pastry &amp; Bakery</h3><p>Roti, laminated dough, cake dan dessert, untuk karier atau usaha kue.</p><span class="meta">1 hari atau 4 minggu · mulai Rp450.000</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="program">
   <div class="container two">
     <div>
-      <span class="eyebrow">Tentang program</span>
+      <span class="eyebrow">Kelas Chef Intensif 3 Bulan</span>
       <h2>Dari dasar dapur sampai siap bekerja di brigade.</h2>
     </div>
     <div>
@@ -258,7 +292,7 @@ footer .brand span{color:#8f877b}
   </div>
 </section>
 
-<section class="section alt" id="kurikulum">
+<section class="section" id="kurikulum">
   <div class="container">
     <span class="eyebrow">Kurikulum</span>
     <h2>Tiga dapur, satu standar.</h2>
@@ -400,7 +434,65 @@ footer .brand span{color:#8f877b}
   </div>
 </section>
 
-<section class="section" id="faq">
+<section class="section dark" id="barista">
+  <div class="container">
+    <span class="eyebrow">Kelas Barista</span>
+    <h2>Dari bar ke bar: siap kerja di coffee shop.</h2>
+    <p class="lead" style="margin-top:20px">Belajar di bar dengan mesin espresso, satu mesin untuk dua peserta. Kelas kecil, maksimal 6 peserta, dibimbing trainer barista berpengalaman di bawah standar Poer Culinary Academy.</p>
+    <div class="two" style="margin-top:56px">
+      <div>
+        <h3 style="color:#fff">Materi</h3>
+        <ul class="checklist dark-list" style="margin-top:20px">
+          <li>Pengetahuan kopi, grind size dan kalibrasi espresso</li>
+          <li>Steaming susu dan latte art dasar</li>
+          <li>Manual brew: V60, Japanese iced coffee, tubruk modern</li>
+          <li>Menu signature, hitungan harga pokok per cup</li>
+          <li>Workflow bar, kebersihan mesin dan pelayanan tamu</li>
+        </ul>
+      </div>
+      <div class="trainer">
+        <div class="tphoto" role="img" aria-label="Foto trainer barista" style="background-image:url('img/trainer-barista.jpg'),linear-gradient(160deg,#3a2c22,#1d1714)"></div>
+        <div><span class="num">Trainer barista</span><h3 style="color:#fff;margin-top:6px">Nama trainer</h3><p style="color:#b8afa2;font-size:15px;margin:6px 0 0">Profil singkat trainer, pengalaman di coffee shop dan kompetisi.</p></div>
+      </div>
+    </div>
+    <div class="prices">
+      <div class="price-card"><span class="num">Barista Dasar</span><div class="amount">Rp2.750.000</div><p>3 hari, 6 jam per hari. Espresso, latte art dasar, manual brew. Bahan praktik, modul dan sertifikat kelulusan.</p></div>
+      <div class="price-card featured"><span class="num">Barista Profesional</span><div class="amount">Rp6.500.000</div><p>4 minggu, Senin sampai Jumat. Semua materi dasar, ditambah menu signature, workflow bar, persiapan uji kompetensi, lalu penyaluran magang ke coffee shop.</p></div>
+      <div class="price-card"><span class="num">Latte Art Lanjutan</span><div class="amount">Rp2.000.000</div><p>2 hari untuk alumni kelas dasar atau barista yang sudah bekerja. Pola tulip, rosetta dan swan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pastry">
+  <div class="container">
+    <span class="eyebrow">Kelas Pastry &amp; Bakery</span>
+    <h2>Lamination, roti dan cake, dengan standar dapur hotel.</h2>
+    <p class="lead" style="margin-top:20px">Program pastry diajar trainer pastry spesialis dan disusun bersama Chef Poer. Cocok untuk calon pastry cook, pemilik usaha kue rumahan, dan siapa pun yang ingin naik level.</p>
+    <div class="two" style="margin-top:56px">
+      <div>
+        <h3>Materi program profesional</h3>
+        <ul class="checklist" style="margin-top:20px">
+          <li>Dasar bakery: adonan roti manis, roti tawar dan sourdough dasar</li>
+          <li>Laminated dough: croissant, danish dan puff pastry</li>
+          <li>Cake: sponge, chiffon, buttercream dan dekorasi</li>
+          <li>Plated dessert dan pastry ala hotel</li>
+          <li>Costing resep dan persiapan usaha atau kerja</li>
+        </ul>
+      </div>
+      <div class="trainer light">
+        <div class="tphoto" role="img" aria-label="Foto trainer pastry" style="background-image:url('img/trainer-pastry.jpg'),linear-gradient(160deg,#d9cdbd,#b9a993)"></div>
+        <div><span class="num">Trainer pastry</span><h3 style="margin-top:6px">Nama trainer</h3><p style="color:var(--ink-2);font-size:15px;margin:6px 0 0">Profil singkat trainer, pengalaman di pastry hotel atau bakery.</p></div>
+      </div>
+    </div>
+    <div class="prices">
+      <div class="price-card"><span class="num">Kelas Pastry 1 Hari</span><div class="amount">Rp450.000</div><p>Satu tema per kelas, misalnya croissant, roti manis atau cake dekorasi. Bahan, resep dan hasil dibawa pulang.</p></div>
+      <div class="price-card featured"><span class="num">Pastry &amp; Bakery Profesional</span><div class="amount">Rp4.500.000</div><p>4 minggu, Senin sampai Jumat. Bakery, laminated dough, cake dan plated dessert. Seragam, bahan praktik, modul dan sertifikat kelulusan.</p></div>
+      <div class="price-card"><span class="num">Kelas Privat</span><div class="amount">Rp1.500.000</div><p>Satu hari penuh, satu sampai dua orang, menu ditentukan sendiri. Cocok untuk pemilik usaha kue.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
   <div class="container two">
     <div>
       <span class="eyebrow">FAQ</span>
@@ -412,24 +504,27 @@ footer .brand span{color:#8f877b}
       <details><summary>Apakah semua peserta mendapat tempat magang?</summary><p>Peserta yang lulus ujian praktik diajukan ke hotel mitra. Penempatan mengikuti kuota dan kebutuhan masing-masing hotel.</p></details>
       <details><summary>Apakah ada sertifikat?</summary><p>Peserta yang lulus mendapat sertifikat kelulusan program dan dibekali persiapan untuk uji kompetensi.</p></details>
       <details><summary>Apakah biaya bisa dicicil?</summary><p>Bisa, 3 kali cicilan Rp4.250.000 di awal setiap bulan kelas.</p></details>
+      <details><summary>Siapa yang mengajar kelas barista dan pastry?</summary><p>Trainer spesialis di masing-masing bidang. Kurikulum dan standar penilaiannya disusun bersama Chef Poer.</p></details>
+      <details><summary>Apakah kelas barista dan pastry bisa pakai asrama?</summary><p>Bisa untuk program 4 minggu. Biaya asrama dan makan dihitung per bulan seperti program chef.</p></details>
       <details><summary>Apakah wajib tinggal di asrama?</summary><p>Tidak wajib. Asrama disediakan untuk peserta dari luar kota. Peserta yang tinggal sendiri tetap bisa mengambil paket makan saja.</p></details>
     </div>
   </div>
 </section>
 
-<section class="section alt" id="daftar">
+<section class="section" id="daftar">
   <div class="container two">
     <div>
       <span class="eyebrow">Pendaftaran</span>
       <h2>Amankan kursi Anda di angkatan berikutnya.</h2>
-      <p class="lead" style="margin-top:20px">Kursi setiap angkatan terbatas 8 peserta. Isi formulir dan admin kami akan menghubungi Anda untuk jadwal tes masuk dan wawancara.</p>
+      <p class="lead" style="margin-top:20px">Kursi setiap kelas terbatas. Isi formulir dan admin kami akan menghubungi Anda untuk jadwal tes masuk dan wawancara.</p>
     </div>
     <form class="apply" id="apply" novalidate>
       <label>Nama lengkap<input name="nama" autocomplete="name" required></label>
       <label>Nomor WhatsApp<input name="wa" inputmode="tel" autocomplete="tel" required></label>
       <label>Usia<input name="usia" inputmode="numeric"></label>
+      <label>Program<select name="program"><option>Kelas Chef Intensif 3 Bulan</option><option>Barista Dasar (3 hari)</option><option>Barista Profesional (4 minggu)</option><option>Latte Art Lanjutan</option><option>Kelas Pastry 1 Hari</option><option>Pastry &amp; Bakery Profesional (4 minggu)</option><option>Kelas Pastry Privat</option></select></label>
       <label>Angkatan<select name="angkatan"><option>Januari 2027</option><option>Februari 2027</option><option>Maret 2027</option><option>April 2027</option></select></label>
-      <label>Tempat tinggal<select name="asrama"><option>Tidak perlu asrama</option><option>Asrama saja</option><option>Asrama + makan 3 kali sehari</option></select></label>
+      <label class="full">Tempat tinggal<select name="asrama"><option>Tidak perlu asrama</option><option>Asrama saja</option><option>Asrama + makan 3 kali sehari</option></select></label>
       <label>Latar belakang<select name="latar"><option>Lulusan SMA/SMK</option><option>Sudah bekerja di dapur</option><option>Pindah karier</option><option>Lainnya</option></select></label>
       <label class="full">Pesan (opsional)<textarea name="pesan"></textarea></label>
       <div class="full"><button class="btn btn-primary" type="submit">Kirim pendaftaran</button></div>
@@ -445,7 +540,7 @@ footer .brand span{color:#8f877b}
       <a class="brand" href="#top"><strong>Poer Culinary Academy</strong><span>LPK · Yogyakarta</span></a>
       <p style="margin-top:20px;max-width:22em">Kelas chef intensif 3 bulan dengan jalur magang di dapur hotel.</p>
     </div>
-    <div><h4>Program</h4><ul><li><a href="#program">Tentang program</a></li><li><a href="#kurikulum">Kurikulum</a></li><li><a href="#magang">Magang</a></li><li><a href="#jadwal">Jadwal</a></li></ul></div>
+    <div><h4>Program</h4><ul><li><a href="#kurikulum">Kelas Chef</a></li><li><a href="#barista">Barista</a></li><li><a href="#pastry">Pastry &amp; Bakery</a></li><li><a href="#magang">Magang</a></li><li><a href="#jadwal">Jadwal</a></li></ul></div>
     <div><h4>Info</h4><ul><li><a href="#biaya">Biaya</a></li><li><a href="#asrama">Asrama</a></li><li><a href="#faq">FAQ</a></li><li><a href="#daftar">Pendaftaran</a></li></ul></div>
     <div><h4>Lokasi</h4><ul><li>Yogyakarta</li><li>Senin sampai Jumat</li><li>08.00 sampai 16.00 WIB</li></ul></div>
   </div>
